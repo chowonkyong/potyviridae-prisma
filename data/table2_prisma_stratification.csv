@@ -1,0 +1,20 @@
+Group,Stage or stratum,Records (n),Share,Length range (nt)
+PRISMA Stage,Identification,"37,021",,
+PRISMA Stage,Deduplication,"37,021",,
+PRISMA Stage,Screening Taxonomy,"37,013",,
+PRISMA Stage,Screening Noise,"36,893",,
+PRISMA Stage,Eligibility Length,"36,106",,
+PRISMA Stage,Included,"36,106",,
+Included Cohort,Total Included Potyviridae,"36,106",100.00%,"200–11,852 (med 880)"
+Genome Stratum,Complete like monopartite genome,"6,997",19.38%,"7,541–11,519 (med 9,736)"
+Genome Stratum,Near complete like monopartite genome,191,0.53%,"7,249–8,996 (med 8,709)"
+Genome Stratum,Bymovirus RNA1 complete like,134,0.37%,"6,945–7,689 (med 7,559)"
+Genome Stratum,Bymovirus RNA2 complete like,128,0.35%,"3,241–4,292 (med 3,585)"
+Genome Stratum,Bymovirus RNA1 near complete like,2,0.01%,"6,684–6,776 (med 6,730)"
+Genome Stratum,Bymovirus RNA2 near complete like,16,0.04%,"2,712–3,234 (med 2,712)"
+Genome Stratum,Partial or subgenomic,"27,527",76.24%,"200–7,233 (med 837)"
+Genome Stratum,Complete like length only unclassified,58,0.16%,"9,052–11,852 (med 9,603)"
+Genome Stratum,Bymovirus segment unknown,991,2.74%,"253–4,646 (med 879)"
+Genome Stratum,Bymovirus RNA2 partial,19,0.05%,"338–2,589 (med 2,095)"
+Genome Stratum,Near complete like length only unclassified,8,0.02%,"7,296–8,182 (med 7,850)"
+Genome Stratum,Bymovirus RNA1 partial,35,0.10%,"258–4,420 (med 936)"

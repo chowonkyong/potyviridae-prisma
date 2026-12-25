@@ -1,0 +1,17 @@
+Section,Metric or path,Records (n),Percent
+Metadata Completeness,sample_country,"32,424",89.80%
+Metadata Completeness,submitter_ref_country,"29,875",82.74%
+Metadata Completeness,host_scientific,"30,688",84.99%
+Metadata Completeness,analysis_year (after fallback),"26,177",72.50%
+Metadata Completeness,ICTV binomial assigned,"34,449",95.41%
+Country Mismatch Summary,Sample vs. Submitter/Ref country mismatch,"5,026",18.85%
+Top Mismatch Path,#1: China → South Korea,218,4.34%
+Top Mismatch Path,#2: Azerbaijan → France,200,3.98%
+Top Mismatch Path,#3: Chile → France,199,3.96%
+Top Mismatch Path,#4: Tunisia → France,162,3.22%
+Top Mismatch Path,#5: China → United States,140,2.79%
+Top Mismatch Path,#6: Venezuela → France,139,2.77%
+Top Mismatch Path,#7: United States → France,136,2.71%
+Top Mismatch Path,#8: Sudan → France,111,2.21%
+Top Mismatch Path,#9: Viet Nam → Australia,105,2.09%
+Top Mismatch Path,#10: Cote d'Ivoire → France,104,2.07%
