@@ -1,0 +1,28 @@
+{
+  "title": "A PRISMA guided metadata audit of 36,106 Potyviridae sequence records from NCBI: curated data, figures and analysis code",
+  "upload_type": "dataset",
+  "description": "Curated data, summary tables, consolidated Figures 1-6 and analysis code for a PRISMA guided metadata audit of Potyviridae sequence records retrieved from NCBI nuccore (37,021 retrieved, 915 excluded, 36,106 included; 6,997 complete-like monopartite genomes; ICTV binomial assignment 95.41%; sample versus submitter country mismatch 18.85% of 26,666 comparable records).",
+  "creators": [
+    {
+      "name": "Choi, Hoseong"
+    },
+    {
+      "name": "Lee, Bong Choon"
+    },
+    {
+      "name": "Cho, Won Kyong"
+    }
+  ],
+  "keywords": [
+    "Potyviridae",
+    "PRISMA",
+    "metadata audit",
+    "NCBI",
+    "ICTV",
+    "complete-like genome",
+    "data curation"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0"
+}
