@@ -1,0 +1,20 @@
+group,stratum_or_step,records_n,share_pct,length_range_nt,notes
+PRISMA_Stage,Identification,37021,,,Records retrieved from NCBI nuccore (potyviridae)
+PRISMA_Stage,Deduplication,37021,,,Unique records after removing duplicate accessions
+PRISMA_Stage,Screening_Taxonomy,37013,,,Records remaining after excluding non-potyviridae taxonomy (excluded at this step: 8)
+PRISMA_Stage,Screening_Noise,36893,,,Records remaining after excluding synthetic/patent/vector/unclassified/metagenome noise (excluded at this step: 120)
+PRISMA_Stage,Eligibility_Length,36106,,,Records remaining after sequence length >= 200 nt filter (excluded at this step: 787)
+PRISMA_Stage,Included,36106,,,Total records included in PRISMA baseline dataset (total excluded: 915)
+Included_Cohort,Total_Included_Potyviridae,36106,100.00%,"200–11,852 (med 880)",Curated Potyviridae dataset
+Genome_Stratum,Complete_like_monopartite_genome,6997,19.38%,"7,541–11,519 (med 9,736)",Stratified by genome length/completeness
+Genome_Stratum,Near_complete_like_monopartite_genome,191,0.53%,"7,249–8,996 (med 8,709)",Stratified by genome length/completeness
+Genome_Stratum,Bymovirus_RNA1_complete_like,134,0.37%,"6,945–7,689 (med 7,559)",Stratified by genome length/completeness
+Genome_Stratum,Bymovirus_RNA2_complete_like,128,0.35%,"3,241–4,292 (med 3,585)",Stratified by genome length/completeness
+Genome_Stratum,Bymovirus_RNA1_near_complete_like,2,0.01%,"6,684–6,776 (med 6,730)",Stratified by genome length/completeness
+Genome_Stratum,Bymovirus_RNA2_near_complete_like,16,0.04%,"2,712–3,234 (med 2,712)",Stratified by genome length/completeness
+Genome_Stratum,Partial_or_subgenomic,27527,76.24%,"200–7,233 (med 837)",Stratified by genome length/completeness
+Genome_Stratum,Complete_like_length_only_unclassified,58,0.16%,"9,052–11,852 (med 9,603)",Additional stratum
+Genome_Stratum,Bymovirus_segment_unknown,991,2.74%,"253–4,646 (med 879)",Additional stratum
+Genome_Stratum,Bymovirus_RNA2_partial,19,0.05%,"338–2,589 (med 2,095)",Additional stratum
+Genome_Stratum,Near_complete_like_length_only_unclassified,8,0.02%,"7,296–8,182 (med 7,850)",Additional stratum
+Genome_Stratum,Bymovirus_RNA1_partial,35,0.10%,"258–4,420 (med 936)",Additional stratum
