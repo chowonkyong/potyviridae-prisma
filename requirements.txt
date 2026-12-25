@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+biopython
+pyyaml
+# optional, only for map panels in potyviridae_prisma.py
+geopandas
+cartopy
+shapely
